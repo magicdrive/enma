@@ -63,6 +63,13 @@
       "automerge": false
     },
     {
+      "description": "Approve major GitHub-hosted runner upgrades after actionlint and runner availability are verified",
+      "matchManagers": ["github-actions"],
+      "matchDepTypes": ["github-runner"],
+      "matchUpdateTypes": ["major"],
+      "dependencyDashboardApproval": true
+    },
+    {
       "description": "Security patches are provided immediately",
       "matchUpdateTypes": ["patch"],
       "matchDatasources": ["go"],
