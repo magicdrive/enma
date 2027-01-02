@@ -6,7 +6,7 @@
   "dependencies": {
     "glob": "^14.0.9",
     "minimatch": "^11.0.13",
-    "renovate": "45.31.0",
+    "renovate": "45.60.0",
     "tar": "^8.1.8"
   },
   "overrides": {
